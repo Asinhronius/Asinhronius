@@ -65,3 +65,8 @@
 > 🐱 *Работаю над тем, чтобы кот-копилка была довольна, а бюджет — счастлив.*
 
 **Спасибо, что заглянули! Не забудьте кликнуть по сундуку. 🎁**
+
+---
+
+## 📺 Канал в VK
+[![VK](https://img.shields.io/badge/VK-Канал-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.ru/asinhronius_projects)
